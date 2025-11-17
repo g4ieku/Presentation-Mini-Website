@@ -79,6 +79,21 @@ body {
 
 #page_1 {
   background: var(--page-first-color);
+
+  h1 {
+    transform: translateY(-1200px);
+    animation: headingMove 2s forwards ease-in;
+  }
+
+  p {
+    transform: translateX(-1800px);
+    animation: paragraphMove 2s forwards ease-in;
+  }
+
+  .btn {
+    transform: translateX(1200px);
+    animation: headingMove 2s forwards ease-in;
+  }
 }
 
 #page_2 {
@@ -92,6 +107,18 @@ body {
 #page_4 {
   background: var(--page-fourth-color);
   color: var(--page-first-color);
+}
+
+@keyframes headingMove {
+  to {
+    transform: translateY(0);
+  }
+}
+
+@keyframes paragraphMove {
+  to {
+    transform: translateX(0);
+  }
 }
 
 @media screen and (max-width: 768px) {
