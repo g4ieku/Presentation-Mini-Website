@@ -11,8 +11,12 @@
 }
 
 html {
-  font-family: "Roboto", sans-serif;
   scroll-behavior: smooth;
+}
+
+body {
+  overflow: hidden;
+  font-family: "Roboto", sans-serif;
 }
 
 :root {
@@ -20,4 +24,71 @@ html {
   --page-second-color: #d2dcb6;
   --page-third-color: #a1bc98;
   --page-fourth-color: #778873;
+
+  --btn-bg-color: #ebd5ab;
+  --btn-bg-hover: #f8f4ec;
+  --btn-font-color: #43334c;
+}
+
+.page {
+  height: 100vh;
+  padding: 0 2.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.page h1 {
+  font-size: 3.5rem;
+  line-height: 1.2;
+  margin: 1.75rem;
+}
+
+.page p {
+  font-size: 1.25rem;
+  line-height: 1.4;
+}
+
+.page .btn {
+  display: inline-block;
+  margin-top: 2rem;
+  padding: 0.75rem 1.75rem;
+  background: var(--btn-bg-color);
+  color: var(--btn-font-color);
+  font-size: 1.1rem;
+  border-radius: 2px;
+  box-shadow: 4px 4px 4px 1px rgba(0, 0, 0, 0.4);
+  transition: all 0.35s ease-in;
+
+  &:hover {
+    background: var(--btn-bg-hover);
+  }
+}
+
+.page .btn_dark {
+  background: var(--btn-bg-hover);
+  margin-right: 10px;
+
+  &:hover {
+    opacity: 0.9;
+  }
+}
+
+#page_1 {
+  background: var(--page-first-color);
+}
+
+#page_2 {
+  background: var(--page-second-color);
+}
+
+#page_3 {
+  background: var(--page-third-color);
+}
+
+#page_4 {
+  background: var(--page-fourth-color);
+  color: var(--page-first-color);
 }
