@@ -64,6 +64,7 @@ body {
 
   &:hover {
     background: var(--btn-bg-hover);
+    box-shadow: none;
   }
 }
 
@@ -91,4 +92,16 @@ body {
 #page_4 {
   background: var(--page-fourth-color);
   color: var(--page-first-color);
+}
+
+@media screen and (max-width: 768px) {
+  .page {
+    h1 {
+      font-size: 2.75rem;
+    }
+
+    p {
+      font-size: 1.1rem;
+    }
+  }
 }
